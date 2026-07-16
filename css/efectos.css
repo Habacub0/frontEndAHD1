@@ -59,7 +59,7 @@
   transform-style: preserve-3d;
 }
 .card:hover {
-  transform: rotateY(12deg);
+  transform: translateY(-8px) rotateY(12deg);
 }
 .nav-link {
   position: relative;
@@ -83,7 +83,8 @@
 }
 .scroll-indicator {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-end;
+
   animation: rebote 1.4s ease-in-out infinite;
   font-size: 2rem;
   color: #2563eb;
