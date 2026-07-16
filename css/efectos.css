@@ -83,7 +83,7 @@
 }
 .scroll-indicator {
   display: flex;
-    justify-content: right;
+  justify-content: flex-end;
   animation: rebote 1.4s ease-in-out infinite;
   font-size: 2rem;
   color: #2563eb;
